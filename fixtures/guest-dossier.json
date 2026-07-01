@@ -1,0 +1,28 @@
+{
+  "guest": "Example Creator Researcher",
+  "topic": "AI-assisted creator credibility workflows",
+  "bio": "Fixture creator who explains how research notes, public sources, and approval gates can improve creator interviews.",
+  "claims_to_probe": [
+    "AI can help creators find source gaps before publishing.",
+    "The strongest content workflow keeps human approval before public claims.",
+    "Short-form clips are better when the evidence table is visible first."
+  ],
+  "sources": [
+    {
+      "label": "Sidepanel bridge export fixture",
+      "type": "repo artifact",
+      "note": "Local fixture showing public-context export into approval bridge."
+    },
+    {
+      "label": "Service dashboard scope output",
+      "type": "repo artifact",
+      "note": "Local service-scope matrix with evidence and risk gates."
+    },
+    {
+      "label": "Operating brief output",
+      "type": "repo artifact",
+      "note": "Batch 05 memory-to-goal brief used as context."
+    }
+  ]
+}
+

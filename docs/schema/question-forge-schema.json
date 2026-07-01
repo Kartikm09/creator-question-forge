@@ -1,0 +1,28 @@
+{
+  "title": "string",
+  "generated_at": "ISO-8601 UTC timestamp",
+  "workflow_role": "input/source -> agent/eval -> evidence -> synthesis/action -> human approval",
+  "guest": "string",
+  "topic": "string",
+  "evidence_table": [
+    {
+      "label": "string",
+      "type": "string",
+      "note": "string",
+      "use": "string"
+    }
+  ],
+  "question_arcs": [
+    {
+      "arc": "string",
+      "intent": "string",
+      "questions": ["string"]
+    }
+  ],
+  "segment_plan": ["segment object"],
+  "risk_review": ["risk object"],
+  "short_form_angles": ["string"],
+  "approval_gates": ["string"],
+  "limits": ["string"]
+}
+

@@ -1,0 +1,100 @@
+{
+  "approval_gates": [
+    "Human approval before GitHub push/publish/upload.",
+    "Human approval before public social post/comment/message.",
+    "Human approval before Chrome store upload or browser permission changes.",
+    "Human approval before public claims about paid engagement, income, adoption, or public use.",
+    "Human approval before remote API/provider integration."
+  ],
+  "delivery_checklist": [
+    "Confirm source inputs and desired output artifacts.",
+    "Run fixture-based proof before presenting a public story.",
+    "Attach evidence links and limits to the scope.",
+    "Review risks and approval gates with a human before public-facing wording is used.",
+    "Record what is excluded from scope."
+  ],
+  "effort_bands": [
+    {
+      "band": "large",
+      "honest_effort": "requires separate discovery before quoting",
+      "pricing_note": "No price claim. Use as internal scoping guidance only."
+    },
+    {
+      "band": "proof-first",
+      "honest_effort": "ship fixture, tests, and approval gate before any requester-facing claim",
+      "pricing_note": "Do not imply paid engagement or adoption."
+    }
+  ],
+  "evidence_links": [
+    "Evidence: `youtube-credibility-sidepanel` exports bridge-ready JSON from public page text and pasted notes.",
+    "Evidence: `sidepanel-radar-approval-bridge` turns exports into approval packets.",
+    "Proof artifact: `content-credibility-radar` produces Markdown and JSON radar reports.",
+    "Package: `approval-packet-publisher-kit` renders GitHub and local public-proof draft artifacts with approval gates.",
+    "work/youtube-credibility-sidepanel/fixtures/bridge-export-sample.json",
+    "work/sidepanel-radar-approval-bridge/docs/demo-output/sidepanel-export-approval/approval-packet.json",
+    "work/personal-memory-goal-brain/docs/demo-output/goal-brief.json"
+  ],
+  "generated_at": "2026-06-24T15:43:21+00:00",
+  "limits": [
+    "Planning artifact only.",
+    "No requester, income, or public-use claim.",
+    "No external API calls.",
+    "No secret handling beyond `.env.example` templates."
+  ],
+  "operating_brief_connection": "Local Agent-Tech Operating Brief",
+  "request_summary": "Scope a local proof-first automation service that turns creator research notes into evidence-backed review packets and human-approved public drafts.",
+  "risks": [
+    {
+      "mitigation": "Browser automation needs permission review and no credential or cookie access.",
+      "risk": "browser"
+    },
+    {
+      "mitigation": "Public social workflows need anti-spam and human-review boundaries.",
+      "risk": "public_social"
+    },
+    {
+      "mitigation": "YouTube workflows must use public context only unless explicit data rights exist.",
+      "risk": "youtube"
+    },
+    {
+      "mitigation": "Public posting must remain human-approved.",
+      "risk": "posting"
+    },
+    {
+      "mitigation": "Personal memory or account data must stay local unless explicitly approved.",
+      "risk": "personal"
+    }
+  ],
+  "service_scopes": [
+    {
+      "acceptance_check": "Runnable fixture output plus human approval boundary.",
+      "deliverable": "Local proof artifact, checklist, or dashboard section.",
+      "name": "Connect public YouTube sidepanel exports to approval packet generation.",
+      "scope_id": "S1",
+      "workflow_stage": "input/source"
+    },
+    {
+      "acceptance_check": "Runnable fixture output plus human approval boundary.",
+      "deliverable": "Local proof artifact, checklist, or dashboard section.",
+      "name": "Create a browser-safe review workflow with no cookie, account, or private analytics access.",
+      "scope_id": "S2",
+      "workflow_stage": "agent/eval"
+    },
+    {
+      "acceptance_check": "Runnable fixture output plus human approval boundary.",
+      "deliverable": "Local proof artifact, checklist, or dashboard section.",
+      "name": "Generate GitHub and local public-proof draft artifacts only after evidence checks.",
+      "scope_id": "S3",
+      "workflow_stage": "evidence"
+    },
+    {
+      "acceptance_check": "Runnable fixture output plus human approval boundary.",
+      "deliverable": "Local proof artifact, checklist, or dashboard section.",
+      "name": "Build a service dashboard for risks, delivery checklist, and approval gates.",
+      "scope_id": "S4",
+      "workflow_stage": "synthesis/action"
+    }
+  ],
+  "title": "Creator Credibility Workflow Automation Scope",
+  "workflow_role": "input/source -> agent/eval -> evidence -> synthesis/action -> human approval"
+}

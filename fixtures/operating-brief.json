@@ -1,0 +1,45 @@
+{
+  "approval_checklist": [
+    "Confirm the memory dump contains no raw secrets or private account data before sharing.",
+    "Confirm every public claim has a linked proof artifact.",
+    "Confirm next actions are planning guidance, not medical, legal, financial, or therapy advice.",
+    "Approve exact GitHub and public-proof wording before posting or publishing."
+  ],
+  "constraints": [
+    "Do not publish, push, upload to Chrome store, edit a public profile, delete repos, or expose secrets without explicit approval.",
+    "Boundary: local planning tool only, not therapy, medical advice, legal advice, or private-data cloud storage.",
+    "Approval: human review required before public claims."
+  ],
+  "evidence": [
+    "Evidence: `youtube-credibility-sidepanel` exports bridge-ready JSON from public page text and pasted notes.",
+    "Evidence: `sidepanel-radar-approval-bridge` turns exports into approval packets.",
+    "Proof artifact: `content-credibility-radar` produces Markdown and JSON radar reports.",
+    "Package: `approval-packet-publisher-kit` renders GitHub and local public-proof draft artifacts with approval gates."
+  ],
+  "generated_at": "2026-06-24T15:36:25+00:00",
+  "goals": [
+    "Goal: keep the connected repo factory focused on AI evaluation, creator credibility, and agent-tech workflow automation.",
+    "Goal: convert approved proof packets into a personal operating brief before choosing the next repo.",
+    "Objective: make each local build traceable from source input to human approval."
+  ],
+  "limits": [
+    "Local planning tool only.",
+    "Does not store data in the cloud.",
+    "Does not provide therapy, medical, legal, or financial advice.",
+    "Does not publish, push, post, or call external APIs."
+  ],
+  "next_actions": [
+    "Pick one primary goal for the next work block: Goal: keep the connected repo factory focused on AI evaluation, creator credibility, and agent-tech workflow automation.",
+    "Attach the strongest proof artifact before making any public claim.",
+    "Review approval boundaries before publishing, pushing, or posting.",
+    "Convert the brief into a small checklist before starting implementation.",
+    "Record what changed and what remains blocked after the work block."
+  ],
+  "open_questions": [
+    "Which Batch 05 repo should follow after the memory goal brain?",
+    "What proof object best connects service dashboard requests to the existing approval packet chain?"
+  ],
+  "source_summary": "17 non-empty lines, 168 words, local-only memory source.",
+  "title": "Local Agent-Tech Operating Brief",
+  "workflow_role": "source/input -> agent/eval -> evidence -> synthesis/action -> human approval"
+}
